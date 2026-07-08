@@ -2,10 +2,10 @@
 
 A modern sports turf booking website created using Emergent.
 
-## 🌐 Live Demo
+## Live Demo
 https://kturf-deploy.preview.emergentagent.com/
 
-## 📋 Features
+## Features
 - Responsive design
 - Hero section
 - About page
@@ -13,15 +13,12 @@ https://kturf-deploy.preview.emergentagent.com/
 - Contact form
 - Modern UI
 
-## 🛠 Built With
+## Built With
 - Emergent
 - HTML
 - CSS
 - JavaScript
 
-## 📷 Screenshots
 
-(Add screenshots below)
-
-## 👩‍💻 Author
+## Author
 Maricel Gealone
